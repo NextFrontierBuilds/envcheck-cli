@@ -1,0 +1,39 @@
+{
+  "name": "envcheck-cli",
+  "version": "1.0.0",
+  "description": "Environment file validator for Node.js projects. Compare .env vs .env.example, scan code for undefined process.env vars. CI-friendly. Works with Claude, Cursor, Copilot.",
+  "main": "index.js",
+  "bin": {
+    "envcheck": "./index.js"
+  },
+  "keywords": [
+    "env",
+    "environment",
+    "dotenv",
+    "validator",
+    "lint",
+    "ci",
+    "devtools",
+    "cli",
+    "ai",
+    "cursor",
+    "claude",
+    "copilot",
+    "vibe-coding",
+    "automation",
+    "mcp"
+  ],
+  "author": "tytaninc7",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NextFrontierBuilds/envcheck-cli"
+  },
+  "homepage": "https://github.com/NextFrontierBuilds/envcheck-cli#readme",
+  "bugs": {
+    "url": "https://github.com/NextFrontierBuilds/envcheck-cli/issues"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
